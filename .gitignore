@@ -1,0 +1,12 @@
+# Ignore everything in this directory
+*
+# Except the .gitignore file itself
+!.gitignore
+# Un-ignore specific dotfiles and directories (add a line for each one you want to track)
+
+!Brewfile
+
+!.aerospace.toml
+
+!.tmux.conf
+
